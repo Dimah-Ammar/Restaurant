@@ -399,7 +399,7 @@ header {
 .reservation-image {
     width: 50%;
     min-width: 0;
-    background-image: url("../assets/images/reservation.png");
+    background-image: url("../assets/images/reservation.webp");
     background-size: cover;
     background-position: center;
 }
