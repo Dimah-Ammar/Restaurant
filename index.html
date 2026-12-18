@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover delicious food and enjoy a memorable dining experience.">
+    <title>Restaurant | Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Restaurant</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="#reservation" class="nav-button">Book A Table</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="section-label">WELCOME TO OUR RESTAURANT</p>
+                <h1>Enjoy Our Delicious Food</h1>
+                <p>
+                    Experience delicious meals prepared with fresh ingredients
+                    and served with care.
+                </p>
+                <a href="#reservation" class="primary-button">Book A Table</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/images/hero-food.png" alt="Delicious restaurant food">
+            </div>
+        </section>
+
+        <!-- Highlight Section -->
+        <section class="highlights">
+            <div class="highlight-card">
+                <h3>Master Chefs</h3>
+                <p>Enjoy meals prepared by experienced chefs.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Quality Food</h3>
+                <p>Fresh ingredients and delicious flavors.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>Online Order</h3>
+                <p>Convenient ordering for your favorite meals.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h3>24/7 Service</h3>
+                <p>We are always ready to serve you.</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about-images">
+                 <img src="assets/images/about-2.png" alt="Restaurant interior">
+                 <img src="assets/images/about-1.png" alt="Restaurant dining experience">
+                 <img src="assets/images/about-4.png" alt="Delicious restaurant food">
+                 <img src="assets/images/about-3.png" alt="Restaurant dining experience">
+            </div>
+
+            <div class="about-content">
+                <p class="section-label">ABOUT US</p>
+                <h2>Welcome to Our Restaurant</h2>
+                <p>
+                    We believe great food brings people together.
+                    Our restaurant is dedicated to providing delicious
+                    meals and a welcoming dining experience.
+                </p>
+                <a href="#" class="primary-button">Read More</a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu" id="menu">
+            <div class="section-heading">
+                <p class="section-label">OUR MENU</p>
+                <h2>Explore Our Delicious Menu</h2>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" id="breakfastTab">Breakfast</button>
+                <button class="menu-tab" id="lunchTab">Lunch</button>
+                <button class="menu-tab" id="dinnerTab">Dinner</button>
+            </div>
+
+            
+<div class="menu-items" id="breakfastMenu">
+
+    <div class="menu-item">
+        <img src="assets/images/breakfast-1.png" alt="Chicken sandwich">
+        <div class="item-details">
+            <h3>Chicken Sandwich</h3>
+            <p>Fresh bread with delicious chicken filling.</p>
+        </div>
+        <span>$12</span>
+    </div>
+
+    <div class="menu-item">
+        <img src="assets/images/breakfast-2.png" alt="Pancakes">
+        <div class="item-details">
+            <h3>Classic Pancakes</h3>
+            <p>Soft pancakes served with fresh toppings.</p>
+        </div>
+        <span>$10</span>
+    </div>
+
+</div>
+
+<div class="menu-items" id="lunchMenu" hidden>
+
+    <div class="menu-item">
+        <img src="assets/images/lunch-1.png" alt="Grilled chicken">
+        <div class="item-details">
+            <h3>Grilled Chicken</h3>
+            <p>Juicy grilled chicken with fresh vegetables.</p>
+        </div>
+        <span>$18</span>
+    </div>
+
+    <div class="menu-item">
+        <img src="assets/images/lunch-2.png" alt="Beef burger">
+        <div class="item-details">
+            <h3>Beef Burger</h3>
+            <p>Freshly prepared burger with special sauce.</p>
+        </div>
+        <span>$15</span>
+    </div>
+
+</div>
+
+<div class="menu-items" id="dinnerMenu" hidden>
+
+    <div class="menu-item">
+        <img src="assets/images/dinner-1.png" alt="Grilled fish">
+        <div class="item-details">
+            <h3>Grilled Fish</h3>
+            <p>Fresh fish served with herbs and vegetables.</p>
+        </div>
+        <span>$20</span>
+    </div>
+
+    <div class="menu-item">
+        <img src="assets/images/dinner-2.png" alt="Chicken pasta">
+        <div class="item-details">
+            <h3>Chicken Pasta</h3>
+            <p>Creamy pasta with tender chicken.</p>
+        </div>
+        <span>$16</span>
+    </div>
+
+</div>
+
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservation" id="reservation">
+            <div class="reservation-image">
+                <!-- Add reservation image here -->
+            </div>
+
+            <div class="reservation-content">
+                <p class="section-label">RESERVATION</p>
+                <h2>Book A Table Online</h2>
+
+                
+<form id="reservationForm">
+
+    <input
+        type="text"
+        id="reservationName"
+        placeholder="Your Name"
+        maxlength="50"
+        required
+    >
+
+    <input
+        type="email"
+        id="reservationEmail"
+        placeholder="Your Email"
+        required
+    >
+
+    <input
+        type="date"
+        id="reservationDate"
+        required
+    >
+
+    <select id="reservationTime" required>
+        <option value="">Select Time</option>
+        <option value="09:00 AM">09:00 AM</option>
+        <option value="10:00 AM">10:00 AM</option>
+        <option value="11:00 AM">11:00 AM</option>
+        <option value="12:00 PM">12:00 PM</option>
+        <option value="01:00 PM">01:00 PM</option>
+        <option value="02:00 PM">02:00 PM</option>
+        <option value="03:00 PM">03:00 PM</option>
+        <option value="04:00 PM">04:00 PM</option>
+        <option value="05:00 PM">05:00 PM</option>
+        <option value="06:00 PM">06:00 PM</option>
+        <option value="07:00 PM">07:00 PM</option>
+        <option value="08:00 PM">08:00 PM</option>
+        <option value="09:00 PM">09:00 PM</option>
+    </select>
+
+    <input
+        type="number"
+        id="reservationPeople"
+        placeholder="Number of People"
+        min="1"
+        required
+    >
+
+    <textarea
+        id="specialRequest"
+        placeholder="Special Request"
+        maxlength="250"
+    ></textarea>
+
+    <button type="submit" class="primary-button">Book Now</button>
+
+</form>
+
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team" id="team">
+            <div class="section-heading">
+                <p class="section-label">OUR TEAM</p>
+                <h2>Meet Our Team</h2>
+            </div>
+
+            
+<div class="team-members">
+
+    <!-- Team Member 1 -->
+    <div class="team-card">
+        <div class="team-image">
+            <img src="assets/images/team-1.png" alt="Head Chef">
+            <div class="team-social">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">𝕏</a>
+                <a href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <div class="team-info">
+            <h3>John Smith</h3>
+            <p>Head Chef</p>
+        </div>
+    </div>
+
+    <!-- Team Member 2 -->
+    <div class="team-card">
+        <div class="team-image">
+            <img src="assets/images/team-2.png" alt="Sous Chef">
+            <div class="team-social">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">𝕏</a>
+                <a href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <div class="team-info">
+            <h3>Harry James</h3>
+            <p>Sous Chef</p>
+        </div>
+    </div>
+
+    <!-- Team Member 3 -->
+    <div class="team-card">
+        <div class="team-image">
+            <img src="assets/images/team-3.png" alt="Restaurant Manager">
+            <div class="team-social">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">𝕏</a>
+                <a href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <div class="team-info">
+            <h3>Elsa Wilson</h3>
+            <p>Restaurant Manager</p>
+        </div>
+    </div>
+
+    <!-- Team Member 4 -->
+    <div class="team-card">
+        <div class="team-image">
+            <img src="assets/images/team-4.png" alt="Assistant Chef">
+            <div class="team-social">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">𝕏</a>
+                <a href="#" aria-label="Instagram">◎</a>
+            </div>
+        </div>
+
+        <div class="team-info">
+            <h3>Janica Taylor</h3>
+            <p>Assistant Chef</p>
+        </div>
+    </div>
+
+</div>
+
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="section-heading">
+                <p class="section-label">TESTIMONIAL</p>
+                <h2>What Our Customers Say</h2>
+            </div>
+
+            
+<div class="testimonial-cards">
+
+    <!-- Testimonial 1 -->
+    <div class="testimonial-card">
+        <div class="testimonial-customer">
+            <img src="assets/images/customer-1.png" alt="Customer">
+            <div>
+                <h3>Sarah Ahmed</h3>
+                <p>Teacher</p>
+            </div>
+        </div>
+
+        <p class="testimonial-review">
+            The food was delicious, and the service was excellent.
+            I really enjoyed the welcoming atmosphere.
+        </p>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-card">
+        <div class="testimonial-customer">
+            <img src="assets/images/customer-2.png" alt="Customer">
+            <div>
+                <h3>Ali Khan</h3>
+                <p>Business Owner</p>
+            </div>
+        </div>
+
+        <p class="testimonial-review">
+            A wonderful dining experience! The meals were fresh,
+            flavorful, and beautifully presented.
+        </p>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-card">
+        <div class="testimonial-customer">
+            <img src="assets/images/customer-3.png" alt="Customer">
+            <div>
+                <h3>Emily Wilson</h3>
+                <p>Designer</p>
+            </div>
+        </div>
+
+        <p class="testimonial-review">
+            Great food and friendly staff. I would definitely
+            recommend this restaurant to my friends.
+        </p>
+    </div>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© Restaurant. All Rights Reserved.</p>
+        <a href="contact.html">Contact Us</a>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollToTop" aria-label="Scroll to top">↑</button>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/reservation.js"></script>
+
+</body>
+</html>

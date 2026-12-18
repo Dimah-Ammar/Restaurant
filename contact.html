@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact our restaurant for questions, feedback, and reservations.">
+    <title>Restaurant | Contact</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Restaurant</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#menu">Menu</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#reservation">Reservation</a></li>
+                <li><a href="index.html#team">Team</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <a href="index.html#reservation" class="nav-button">Book A Table</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Contact Heading -->
+        <section class="contact-heading">
+            <p class="section-label">CONTACT US</p>
+            <h1>Get In Touch With Us</h1>
+            <p>We would love to hear from you. Send us your questions or feedback.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        placeholder="Your Name"
+                        maxlength="50"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        placeholder="Your Email"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        placeholder="Subject"
+                        maxlength="100"
+                        required
+                    >
+
+                    <textarea
+                        id="contactMessage"
+                        placeholder="Write Your Message"
+                        maxlength="250"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="primary-button">
+                        Send Message
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- Static Location Image -->
+            <div class="contact-location">
+
+    <img src="assets/images/restaurant-location.png" alt="Restaurant location">
+
+    <div class="location-details">
+        <h2>Restaurant Information</h2>
+
+        <p><strong>Address:</strong> 25 Garden Avenue, Islamabad, Pakistan</p>
+
+        <p><strong>Phone:</strong> +92 300 0000000</p>
+
+        <p><strong>Email:</strong> hello@restaurant.example</p>
+
+        <p><strong>Opening Hours:</strong> Monday - Sunday, 09:00 AM - 09:00 PM</p>
+    </div>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© Restaurant. All Rights Reserved.</p>
+        <a href="index.html">Home</a>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollToTop" aria-label="Scroll to top">↑</button>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

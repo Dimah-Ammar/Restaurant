@@ -1,0 +1,1024 @@
+/* =========================
+   General Reset
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+header,
+section,
+footer {
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================
+   Header and Navigation
+========================= */
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FEA116;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 2vw, 30px);
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #FEA116;
+}
+
+.nav-button {
+    background-color: #FEA116;
+    color: #ffffff;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #e88d00;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 60px 8%;
+    background-color: #0F172B;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 48%;
+    min-width: 0;
+}
+
+.section-label {
+    color: #FEA116;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(32px, 3.5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p:not(.section-label) {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    background-color: #FEA116;
+    color: #ffffff;
+    padding: 15px 28px;
+    border: none;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: #e88d00;
+}
+
+.hero-image {
+    width: 48%;
+    min-width: 0;
+    height: auto;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 90%;
+    animation: rotateFood 25s linear infinite;
+}
+
+@keyframes rotateFood {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================
+   Highlights Section
+========================= */
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 60px 8%;
+    background-color: #ffffff;
+}
+
+.highlight-card {
+    min-width: 0;
+    padding: 35px 25px;
+    background-color: #f5f5f5;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.highlight-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #0F172B;
+}
+
+.highlight-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666666;
+}
+
+.highlight-card:hover {
+    background-color: #FEA116;
+    color: #ffffff;
+}
+
+.highlight-card:hover h3,
+.highlight-card:hover p {
+    color: #ffffff;
+}
+
+
+/* =========================
+   About Section
+========================= */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 80px 8%;
+}
+
+.about-images,
+.about-content {
+    width: calc(50% - 18px);
+    min-width: 0;
+}
+
+.about-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: center;
+}
+
+.about-images img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-images img:first-child {
+    margin-top: 35px;
+}
+
+.about-images img:last-child {
+    margin-bottom: 35px;
+}
+
+.about-content h2 {
+    font-size: clamp(27px, 3vw, 36px);
+    color: #0F172B;
+    margin-bottom: 20px;
+}
+
+.about-content p:not(.section-label) {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   Menu Section
+========================= */
+
+.menu {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 3vw, 36px);
+    color: #0F172B;
+}
+
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.menu-tab {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 20px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #333333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-tab:hover,
+.menu-tab.active {
+    color: #FEA116;
+    border-bottom-color: #FEA116;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+    padding: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.menu-item img {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.item-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.item-details h3 {
+    font-size: 18px;
+    color: #0F172B;
+    margin-bottom: 8px;
+}
+
+.item-details p {
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.5;
+}
+
+.menu-item span {
+    color: #FEA116;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.menu-items[hidden] {
+    display: none !important;
+}
+
+
+/* =========================
+   Reservation Section
+========================= */
+
+.reservation {
+    display: flex;
+    min-height: 550px;
+    background-color: #0F172B;
+    color: #ffffff;
+}
+
+.reservation-image {
+    width: 50%;
+    min-width: 0;
+    background-image: url("../assets/images/reservation.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.reservation-content {
+    width: 50%;
+    min-width: 0;
+    padding: 60px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reservation-content h2 {
+    font-size: clamp(27px, 3vw, 36px);
+    margin-bottom: 30px;
+}
+
+#reservationForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+#reservationForm input,
+#reservationForm select,
+#reservationForm textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    outline: none;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+#reservationForm input:focus,
+#reservationForm select:focus,
+#reservationForm textarea:focus {
+    border-color: #FEA116;
+}
+
+#reservationForm textarea {
+    grid-column: 1 / -1;
+    height: 110px;
+    resize: vertical;
+}
+
+#reservationForm button {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+.reservation-content>.section-label,
+.reservation-content h2,
+#reservationForm {
+    width: 100%;
+    max-width: 700px;
+}
+
+
+/* =========================
+   SweetAlert2 Custom Styling
+========================= */
+
+.swal2-popup {
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.swal2-title {
+    color: #0F172B;
+    font-size: 25px;
+}
+
+.swal2-html-container {
+    color: #666666;
+    font-size: 15px;
+}
+
+.swal2-confirm {
+    background-color: #FEA116 !important;
+    border-radius: 5px !important;
+    padding: 12px 28px !important;
+    font-weight: bold !important;
+}
+
+.swal2-confirm:focus {
+    box-shadow: 0 0 0 3px rgba(254, 161, 22, 0.3) !important;
+}
+
+
+/* =========================
+   Team Section
+========================= */
+
+.team {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.team-members {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.team-card {
+    min-width: 0;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+.team-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.team-social {
+    position: absolute;
+    bottom: -55px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    background-color: rgba(15, 23, 43, 0.9);
+    transition: bottom 0.3s ease;
+}
+
+.team-card:hover .team-social {
+    bottom: 0;
+}
+
+.team-social a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #FEA116;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.team-info {
+    padding: 20px 10px;
+}
+
+.team-info h3 {
+    color: #0F172B;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.team-info p {
+    color: #666666;
+    font-size: 14px;
+}
+
+
+/* =========================
+   Testimonials Section
+========================= */
+
+.testimonials {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    min-width: 0;
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 8px;
+    text-align: left;
+    border: 1px solid #eeeeee;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    background-color: #FEA116;
+    transform: translateY(-5px);
+}
+
+.testimonial-customer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.testimonial-customer img {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.testimonial-customer h3 {
+    color: #0F172B;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.testimonial-customer p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.testimonial-review {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.testimonial-card:hover h3,
+.testimonial-card:hover .testimonial-customer p,
+.testimonial-card:hover .testimonial-review {
+    color: #ffffff;
+}
+
+
+/* =========================
+   Footer Section
+========================= */
+
+footer {
+    background-color: #0F172B;
+    color: #ffffff;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+footer a {
+    color: #FEA116;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+
+/* =========================
+   Scroll To Top Button
+========================= */
+
+#scrollToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: #FEA116;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#scrollToTop:hover {
+    background-color: #e58e0b;
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   Tablet and Medium Screens
+========================= */
+
+@media (max-width: 1100px) {
+    .navbar {
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 14px;
+    }
+    .nav-links a {
+        font-size: 14px;
+    }
+    .nav-button {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    .hero,
+    .highlights,
+    .about,
+    .menu,
+    .team,
+    .testimonials {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+    .hero-content h1 {
+        font-size: 40px;
+    }
+    .highlight-card {
+        padding: 30px 18px;
+    }
+    .reservation-content {
+        padding: 50px 4%;
+    }
+    .testimonial-card {
+        padding: 25px 20px;
+    }
+}
+
+
+/* =========================
+   Tablet Layout
+========================= */
+
+@media (max-width: 992px) {
+    .highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .team-members {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .testimonial-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+    .reservation-content {
+        padding: 45px 4%;
+    }
+}
+
+
+/* =========================
+   Mobile Layout
+========================= */
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .navbar {
+        position: relative;
+        padding: 18px 6%;
+    }
+    .menu-toggle {
+        display: block;
+        color: #0F172B;
+        font-size: 30px;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        background-color: #ffffff;
+        padding: 10px 0;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+    .nav-links a {
+        display: block;
+        padding: 15px;
+    }
+    .nav-links a:hover {
+        background-color: #f8f9fa;
+    }
+    .nav-button {
+        display: none;
+    }
+    /* Hero */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 6% 35px;
+        min-height: auto;
+        gap: 25px;
+    }
+    .hero-content {
+        width: 100%;
+    }
+    .hero-content h1 {
+        font-size: 34px;
+    }
+    .hero-content p:not(.section-label) {
+        font-size: 15px;
+    }
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .hero-image img {
+        width: 85%;
+        max-width: 260px;
+    }
+    /* About */
+    .about {
+        flex-direction: column;
+        padding: 50px 6%;
+        gap: 35px;
+    }
+    .about-images,
+    .about-content {
+        width: 100%;
+    }
+    .about-images img {
+        height: 200px;
+    }
+    .about-images img:first-child {
+        margin-top: 20px;
+    }
+    .about-images img:last-child {
+        margin-bottom: 20px;
+    }
+    .about-content h2 {
+        font-size: 30px;
+    }
+    /* Menu */
+    .menu {
+        padding: 60px 6%;
+    }
+    .section-heading h2 {
+        font-size: 30px;
+    }
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+    .menu-tabs {
+        gap: 10px;
+    }
+    .menu-tab {
+        padding: 10px 14px;
+        font-size: 15px;
+    }
+    /* Reservation */
+    .reservation {
+        flex-direction: column;
+    }
+    .reservation-image {
+        width: 100%;
+        min-height: 300px;
+    }
+    .reservation-content {
+        width: 100%;
+        padding: 45px 6%;
+    }
+    .reservation-content h2 {
+        font-size: 30px;
+    }
+    /* Footer */
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 6%;
+    }
+}
+
+
+/* =========================
+   Small Mobile Screens
+========================= */
+
+@media (max-width: 576px) {
+    .highlights {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+    }
+    .team-members {
+        grid-template-columns: 1fr;
+    }
+    .team-image img {
+        height: 320px;
+    }
+    .testimonial-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   Extra Small Screens
+========================= */
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 35px 5%;
+        gap: 20px;
+    }
+    .hero-content h1 {
+        font-size: 29px;
+    }
+    .hero-image img {
+        width: 80%;
+        max-width: 220px;
+    }
+    .menu-item {
+        gap: 12px;
+        padding: 12px 0;
+    }
+    .menu-item img {
+        width: 70px;
+        height: 70px;
+    }
+    .item-details h3 {
+        font-size: 16px;
+    }
+    .item-details p {
+        font-size: 12px;
+    }
+    .menu-item span {
+        font-size: 15px;
+    }
+    #reservationForm {
+        grid-template-columns: 1fr;
+    }
+    #reservationForm textarea,
+    #reservationForm button {
+        grid-column: 1;
+    }
+    .reservation-image {
+        min-height: 230px;
+    }
+    .reservation-content {
+        padding: 35px 5%;
+    }
+    .reservation-content h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* =========================
+   Centered Content Width
+========================= */
+
+.navbar,
+.hero,
+.highlights,
+.about,
+.menu,
+.team,
+.testimonials,
+footer {
+    padding-left: max(6%, calc((100% - 1400px) / 2));
+    padding-right: max(6%, calc((100% - 1400px) / 2));
+}
+
+
+/* Keep reservation form from stretching too wide */
+
+#reservationForm {
+    width: 100%;
+    max-width: 700px;
+}
